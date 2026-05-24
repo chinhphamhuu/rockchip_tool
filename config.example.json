@@ -1,0 +1,26 @@
+{
+  "wsl": {
+    "distro": "Ubuntu-24.04",
+    "default_project_root": "~/rockchip_rom_gui/projects"
+  },
+  "tools": {
+    "afptool_rs": "~/rockchip_rom_gui/tools/afptool-rs-linux-x86_64",
+    "avbtool_py": "~/rockchip_rom_gui/tools/avbtool.py",
+    "lpunpack": "~/rockchip_rom_gui/tools/lpunpack_and_lpmake/bin/lpunpack",
+    "lpmake": "~/rockchip_rom_gui/tools/lpunpack_and_lpmake/bin/lpmake",
+    "lpdump": "~/rockchip_rom_gui/tools/lpunpack_and_lpmake/bin/lpdump",
+    "simg2img": "simg2img",
+    "img2simg": "img2simg",
+    "debugfs": "debugfs",
+    "e2fsck": "e2fsck",
+    "resize2fs": "resize2fs",
+    "dumpe2fs": "dumpe2fs",
+    "python3": "python3"
+  },
+  "safety": {
+    "allow_flash_in_mvp": false,
+    "require_rkfw_md5_verify": true,
+    "require_vbmeta_check": true,
+    "require_super_repack_verify": true
+  }
+}
